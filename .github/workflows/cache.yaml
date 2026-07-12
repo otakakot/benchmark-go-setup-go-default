@@ -29,12 +29,12 @@ jobs:
           go-version-file: go.mod
           cache: true
 
-      - name: go mod download
+      - name: Download modules
         run: |
           set -euo pipefail
           /usr/bin/time -v go mod download
 
-      - name: go build
+      - name: Build Go
         run: |
           set -euo pipefail
           /usr/bin/time -v go build ./...
