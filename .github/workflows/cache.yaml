@@ -26,6 +26,7 @@ jobs:
       - name: Setup Go with cache
         uses: actions/setup-go@v6.5.0
         with:
+          go-version-file: go.mod
           cache: true
 
       - name: go mod download
