@@ -9,7 +9,7 @@ import (
 func main() {
 	engine := gin.Default()
 
-	engine.GET("/" func(ctx *gin.Context) {
+	engine.GET("/", func(ctx *gin.Context) {
 		ctx.JSON(http.StatusOK, "ok")
 	})
 
